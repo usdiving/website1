@@ -13,7 +13,7 @@ It loads Google Fonts (Playfair Display, Montserrat),
 [[styles.css]], the [[EmailJS]] browser SDK from jsDelivr,
 and [[script.js]] at the end of the body.
 
-Section order and anchors are on [[Site Structure]]. All
+Section order and anchors are on [[Site_Structure]]. All
 outgoing shop links use the Zinzino referral shop
 `https://www.zinzino.com/2020240904`; see [[Zinzino]].
 

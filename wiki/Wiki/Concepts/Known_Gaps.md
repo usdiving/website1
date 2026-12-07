@@ -13,7 +13,7 @@ code before acting on any of these; some may be fixed.
 
 - **Partner links go nowhere.** Both "Become a Partner" and
   "Start Your Partner Journey" have `href="#"` in
-  [[index.html Page]].
+  [[index.html_Page]].
 - **EmailJS is not configured.** The public key, service id
   and template id in [[script.js]] are still
   `YOUR_PUBLIC_KEY` and friends. Until they are filled in,
@@ -22,16 +22,16 @@ code before acting on any of these; some may be fixed.
 - **Bio titles lag the request.** The prompts asked for
   "World and European Masters diving champion"; the page
   still says "Multiple-Time World, European & National
-  Champion". See [[Site History]].
+  Champion". See [[Site_History]].
 - **Instagram link** points to `instagram.com/usdiving`,
   which is USA Diving, not Stefanos.
 - **Unused images.** `stefanos-pro.jpg` and
-  `stefanos2.jpg` are not referenced. See [[Site Images]].
+  `stefanos2.jpg` are not referenced. See [[Site_Images]].
 - **Inline styles.** `style="display: none"` on
   `#quizNext` and `#quizResult`, against
-  [[Decision - Vanilla Static Site]].
+  [[Decision_-_Vanilla_Static_Site]].
 - **Unescaped email** in the quiz result, see
-  [[Health Balance Quiz]].
+  [[Health_Balance_Quiz]].
 - **Stale product copy.** The Balance Oil card uses a coffee
   cup icon (`&#9749;`).
 

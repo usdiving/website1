@@ -10,9 +10,9 @@ timestamp: 2026-09-16T00:00:00Z
 # EmailJS
 
 EmailJS sends email from client-side JavaScript, so the
-static site needs no backend. [[index.html Page]] loads the
+static site needs no backend. [[index.html_Page]] loads the
 `@emailjs/browser@4` SDK from jsDelivr, and [[script.js]]
-calls `emailjs.send` when the [[Health Balance Quiz]]
+calls `emailjs.send` when the [[Health_Balance_Quiz]]
 finishes.
 
 ## Setup
@@ -27,7 +27,7 @@ The public key is meant to be visible in the browser, so it
 is fine in the repo. Nothing else secret should go there.
 
 As of 2026-09 the values are still placeholders, see
-[[Known Gaps]].
+[[Known_Gaps]].
 
 ## Sources
 

@@ -15,12 +15,12 @@ a health and wellness advisor, and a network marketing
 specialist. He is the brand ambassador for [[Zinzino]].
 
 Public links on the page: I Love Aquatics, LinkedIn, and an
-Instagram link (see [[Known Gaps]]). The Zoom sessions run
+Instagram link (see [[Known_Gaps]]). The Zoom sessions run
 through MeetWithStefanos.com.
 
-His photo is `Stefanos_diamond.jpg`, see [[Site Images]].
+His photo is `Stefanos_diamond.jpg`, see [[Site_Images]].
 How his description changed over time is on
-[[Site History]].
+[[Site_History]].
 
 ## Sources
 

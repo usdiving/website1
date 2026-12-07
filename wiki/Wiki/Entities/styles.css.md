@@ -9,7 +9,7 @@ timestamp: 2026-09-16T00:00:00Z
 # styles.css
 
 `website/styles.css` (about 1050 lines) holds every style,
-per [[Decision - Vanilla Static Site]]. Colors and sizes are
+per [[Decision_-_Vanilla_Static_Site]]. Colors and sizes are
 CSS variables in `:root`: gold shades, near-black
 backgrounds, `--max-width: 960px`, `--radius: 14px`.
 

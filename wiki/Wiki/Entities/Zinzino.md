@@ -21,11 +21,11 @@ The site links to Zinzino in three ways:
   result);
 - a business presentation video on `zinzino.tv`;
 - the partner sign-up, which is still a `#` placeholder,
-  see [[Known Gaps]].
+  see [[Known_Gaps]].
 
-The [[Health Balance Quiz]] frames its results around the
+The [[Health_Balance_Quiz]] frames its results around the
 omega-6 to omega-3 balance that the BalanceTest measures.
-[[Stefanos Evangelos Tzivopoulos]] is the brand ambassador.
+[[Stefanos_Evangelos_Tzivopoulos]] is the brand ambassador.
 
 ## Sources
 

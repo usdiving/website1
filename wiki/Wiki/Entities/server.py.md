@@ -12,7 +12,7 @@ timestamp: 2026-09-16T00:00:00Z
 http://localhost:8000 using the standard library
 (`http.server`, `socketserver`). It is for local preview
 only; production is any static host, see
-[[Decision - Vanilla Static Site]].
+[[Decision_-_Vanilla_Static_Site]].
 
 It sends no-cache headers so edits to [[styles.css]] and
 [[script.js]] show on reload, and it forces the right MIME

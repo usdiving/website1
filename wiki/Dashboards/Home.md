@@ -17,21 +17,21 @@ ambassador.
 
 ## Where to start
 
-- [[Site Structure]] lists the page sections in order.
-- [[Health Balance Quiz]] explains the only interactive
+- [[Site_Structure]] lists the page sections in order.
+- [[Health_Balance_Quiz]] explains the only interactive
   feature, which is also the lead capture.
-- [[Site History]] tells how the site got here, prompt by
+- [[Site_History]] tells how the site got here, prompt by
   prompt.
-- [[Known Gaps]] lists placeholders and loose ends as of
+- [[Known_Gaps]] lists placeholders and loose ends as of
   2026-09.
 
 ## Files
 
-- [[index.html Page]], [[styles.css]], [[script.js]]
+- [[index.html_Page]], [[styles.css]], [[script.js]]
 - [[server.py]] for local preview
-- [[Site Images]]
+- [[Site_Images]]
 
 ## External systems
 
-- [[Zinzino]], [[EmailJS]], [[Stefanos Evangelos Tzivopoulos]]
-- [[Decision - Vanilla Static Site]]
+- [[Zinzino]], [[EmailJS]], [[Stefanos_Evangelos_Tzivopoulos]]
+- [[Decision_-_Vanilla_Static_Site]]

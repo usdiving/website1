@@ -20,7 +20,7 @@ backend.
 - Every prompt in `myprompts/p01.md` asks for a single-page
   static site.
 - The page has one interactive feature, the
-  [[Health Balance Quiz]]. It does not need more.
+  [[Health_Balance_Quiz]]. It does not need more.
 
 ## Consequences
 
@@ -29,8 +29,8 @@ backend.
   hosted [[EmailJS]] service from the browser.
 - Local preview is a plain HTTP server, see [[server.py]].
 - A few inline `style="display: none"` attributes remain in
-  [[index.html Page]], which bends the one-stylesheet rule.
-  See [[Known Gaps]].
+  [[index.html_Page]], which bends the one-stylesheet rule.
+  See [[Known_Gaps]].
 
 ## Sources
 

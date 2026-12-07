@@ -18,8 +18,8 @@ As of 2026-09 `website/images/` holds four files:
 | `stefanos2.jpg` | Not used |
 
 `Stefanos_diamond.jpg` was chosen by name in the last
-prompt, see [[Site History]]. The two unused photos are
-listed in [[Known Gaps]].
+prompt, see [[Site_History]]. The two unused photos are
+listed in [[Known_Gaps]].
 
 ## Sources
 

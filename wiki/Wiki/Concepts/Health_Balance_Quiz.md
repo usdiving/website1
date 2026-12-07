@@ -12,7 +12,7 @@ The quiz is the site's lead capture. A visitor gives an
 email, answers five questions, gets one of three results,
 and is sent to the [[Zinzino]] shop. The code is in
 [[script.js]]; the markup is the `#quiz` section of
-[[index.html Page]].
+[[index.html_Page]].
 
 ## Flow
 
@@ -42,7 +42,7 @@ and is sent to the [[Zinzino]] shop. The code is in
   escaping the value would be cleaner.
 - Emails are not stored anywhere by the site. If EmailJS is
   not configured, nothing is sent and the address is lost.
-  See [[Known Gaps]].
+  See [[Known_Gaps]].
 
 ## Sources
 

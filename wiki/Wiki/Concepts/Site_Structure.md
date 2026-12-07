@@ -8,11 +8,11 @@ timestamp: 2026-09-16T00:00:00Z
 
 # Site Structure
 
-Everything lives in one file, [[index.html Page]], under
+Everything lives in one file, [[index.html_Page]], under
 `website/`. The sticky navbar links to anchors on the same
 page. As of 2026-09 the sections render in this order:
 
-1. `#quiz`: the [[Health Balance Quiz]] with its launch
+1. `#quiz`: the [[Health_Balance_Quiz]] with its launch
    panel, email gate and question card. It sits above the
    hero, so it is the first thing a visitor sees.
 2. `#home`: hero. Headline "Take Control of the Balance of
@@ -28,7 +28,7 @@ page. As of 2026-09 the sections render in this order:
 6. `#zoom`: button to the live Zoom session at
    MeetWithStefanos.com.
 7. `#about`: photo and bio of
-   [[Stefanos Evangelos Tzivopoulos]].
+   [[Stefanos_Evangelos_Tzivopoulos]].
 8. `#contact`: I Love Aquatics, Instagram, LinkedIn.
 9. Footer with the year filled in by [[script.js]].
 

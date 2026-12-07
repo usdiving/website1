@@ -15,7 +15,7 @@ timestamp: 2026-09-16T00:00:00Z
   inserts into the hero, redrawn with
   `requestAnimationFrame` and rebuilt on resize;
 - fills the footer year;
-- runs the [[Health Balance Quiz]], including the email
+- runs the [[Health_Balance_Quiz]], including the email
   gate and the [[EmailJS]] send.
 
 The three EmailJS ids sit at the top of the file with setup

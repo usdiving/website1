@@ -83,7 +83,7 @@ Upload the contents of `website/` to any static host.
 - Instagram link points to `@usdiving`, not Stefanos
 - Two unused photos in `website/images/`
 
-Details in `wiki/Wiki/Concepts/Known Gaps.md`.
+Details in `wiki/Wiki/Concepts/Known_Gaps.md`.
 
 ## Tech Notes
 

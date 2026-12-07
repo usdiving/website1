@@ -13,7 +13,7 @@ The requirements are kept as a running list of prompts in
 so that file is the best record of intent.
 
 1. **Personal page** (2026-05-30). A one-page site for
-   [[Stefanos Evangelos Tzivopoulos]] on WeLive2Inspire.com,
+   [[Stefanos_Evangelos_Tzivopoulos]] on WeLive2Inspire.com,
    with a hero photo and a short bio.
 2. **Zinzino pivot.** The purpose changed to inviting
    people to [[Zinzino]]. Added the health quiz, shop,
@@ -28,10 +28,10 @@ so that file is the best record of intent.
    wellness advisor). The wake-up call section with the
    symptom questions was added.
 4. **Photo choice.** `Stefanos_diamond.jpg` was picked as
-   his photo. See [[Site Images]].
+   his photo. See [[Site_Images]].
 
 The email gate and [[EmailJS]] hookup in the
-[[Health Balance Quiz]] are not in the prompt file; they
+[[Health_Balance_Quiz]] are not in the prompt file; they
 were added along the way.
 
 ## Sources
