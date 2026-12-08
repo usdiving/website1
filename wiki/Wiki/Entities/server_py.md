@@ -14,8 +14,8 @@ http://localhost:8000 using the standard library
 only; production is any static host, see
 [[Decision_-_Vanilla_Static_Site]].
 
-It sends no-cache headers so edits to [[styles.css]] and
-[[script.js]] show on reload, and it forces the right MIME
+It sends no-cache headers so edits to [[styles_css]] and
+[[script_js]] show on reload, and it forces the right MIME
 types for `.js` and `.css`. Run it with
 `python3 server.py`. It changes into `website/` itself, so
 it works from any directory.

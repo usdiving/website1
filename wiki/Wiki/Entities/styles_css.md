@@ -21,7 +21,7 @@ responsive block at the end.
 
 The quiz relies on two classes here,
 `quiz-card--hidden` and `quiz-card--visible`, which
-[[script.js]] toggles.
+[[script_js]] toggles.
 
 ## Sources
 

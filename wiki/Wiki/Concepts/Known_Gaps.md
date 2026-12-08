@@ -13,9 +13,9 @@ code before acting on any of these; some may be fixed.
 
 - **Partner links go nowhere.** Both "Become a Partner" and
   "Start Your Partner Journey" have `href="#"` in
-  [[index.html_Page]].
+  [[index_html_Page]].
 - **EmailJS is not configured.** The public key, service id
-  and template id in [[script.js]] are still
+  and template id in [[script_js]] are still
   `YOUR_PUBLIC_KEY` and friends. Until they are filled in,
   [[EmailJS]] sends nothing, yet the page tells the visitor
   their results are on the way.

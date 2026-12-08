@@ -10,8 +10,8 @@ timestamp: 2026-09-16T00:00:00Z
 
 `website/index.html` (about 450 lines) is the whole site.
 It loads Google Fonts (Playfair Display, Montserrat),
-[[styles.css]], the [[EmailJS]] browser SDK from jsDelivr,
-and [[script.js]] at the end of the body.
+[[styles_css]], the [[EmailJS]] browser SDK from jsDelivr,
+and [[script_js]] at the end of the body.
 
 Section order and anchors are on [[Site_Structure]]. All
 outgoing shop links use the Zinzino referral shop

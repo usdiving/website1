@@ -8,7 +8,7 @@ timestamp: 2026-09-16T00:00:00Z
 
 # Site Structure
 
-Everything lives in one file, [[index.html_Page]], under
+Everything lives in one file, [[index_html_Page]], under
 `website/`. The sticky navbar links to anchors on the same
 page. As of 2026-09 the sections render in this order:
 
@@ -30,10 +30,10 @@ page. As of 2026-09 the sections render in this order:
 7. `#about`: photo and bio of
    [[Stefanos_Evangelos_Tzivopoulos]].
 8. `#contact`: I Love Aquatics, Instagram, LinkedIn.
-9. Footer with the year filled in by [[script.js]].
+9. Footer with the year filled in by [[script_js]].
 
 Every quiz button carries the class `js-quiz-trigger`.
-That is how [[script.js]] finds them, so a new quiz button
+That is how [[script_js]] finds them, so a new quiz button
 only needs the class.
 
 ## Sources

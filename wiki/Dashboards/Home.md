@@ -27,8 +27,8 @@ ambassador.
 
 ## Files
 
-- [[index.html_Page]], [[styles.css]], [[script.js]]
-- [[server.py]] for local preview
+- [[index_html_Page]], [[styles_css]], [[script_js]]
+- [[server_py]] for local preview
 - [[Site_Images]]
 
 ## External systems

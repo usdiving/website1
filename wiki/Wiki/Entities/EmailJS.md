@@ -10,14 +10,14 @@ timestamp: 2026-09-16T00:00:00Z
 # EmailJS
 
 EmailJS sends email from client-side JavaScript, so the
-static site needs no backend. [[index.html_Page]] loads the
-`@emailjs/browser@4` SDK from jsDelivr, and [[script.js]]
+static site needs no backend. [[index_html_Page]] loads the
+`@emailjs/browser@4` SDK from jsDelivr, and [[script_js]]
 calls `emailjs.send` when the [[Health_Balance_Quiz]]
 finishes.
 
 ## Setup
 
-In [[script.js]], replace `EMAILJS_PUBLIC_KEY`,
+In [[script_js]], replace `EMAILJS_PUBLIC_KEY`,
 `EMAILJS_SERVICE_ID` and `EMAILJS_TEMPLATE_ID`. The
 template must use these variables: `to_email`,
 `result_emoji`, `result_title`, `result_body`,

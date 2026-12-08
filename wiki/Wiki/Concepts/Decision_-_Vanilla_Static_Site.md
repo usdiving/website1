@@ -27,9 +27,9 @@ backend.
 - Any static host can serve `website/` as is.
 - The quiz cannot send email by itself, so it uses the
   hosted [[EmailJS]] service from the browser.
-- Local preview is a plain HTTP server, see [[server.py]].
+- Local preview is a plain HTTP server, see [[server_py]].
 - A few inline `style="display: none"` attributes remain in
-  [[index.html_Page]], which bends the one-stylesheet rule.
+  [[index_html_Page]], which bends the one-stylesheet rule.
   See [[Known_Gaps]].
 
 ## Sources

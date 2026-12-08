@@ -11,8 +11,8 @@ timestamp: 2026-09-16T00:00:00Z
 The quiz is the site's lead capture. A visitor gives an
 email, answers five questions, gets one of three results,
 and is sent to the [[Zinzino]] shop. The code is in
-[[script.js]]; the markup is the `#quiz` section of
-[[index.html_Page]].
+[[script_js]]; the markup is the `#quiz` section of
+[[index_html_Page]].
 
 ## Flow
 
